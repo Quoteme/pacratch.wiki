@@ -58,7 +58,7 @@ Template config file:
 
 this config file would generate the following pacratch-card:
 
-![example Fdrosch card](https://i.imgur.com/Ea2dxFu.png)
+![example Fdrosch card](https://i.imgur.com/Cv8YOra.png)
 
 # Contacting me
 

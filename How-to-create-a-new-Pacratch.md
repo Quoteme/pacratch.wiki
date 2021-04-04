@@ -15,17 +15,17 @@ Due to heavy development one can only create monster cards so far (no status eff
 I will also add more options for color and background images and so on!
 
 1. Draw your monster and save it as a PNG file ([example](https://raw.githubusercontent.com/Quoteme/pacratch/master/res/pacratcher/fdrosch.png))
-2. Fill in the template config file below and send it to me
+2. Fill in the template config file below and send it to me. To set one property to it's default value, just remove the line from your config.
 
 Template config file:
 ```
 {
-	"name": "Fdrosch" <-- Name of Card,
-	"description": "A sinister being, usually found in the depths of the Guacacaca-forests where unfortunate travelers experience it's strong stench." <-- The description under it,
-	"img": "./res/pacratcher/fdrosch.png" <-- you can leave this empty,
-	"width": 251.75 <-- ingame width of your pacratch (i can fill this in for you),
-	"height": 169.5 <-- ingame height of your pacratch (i can fill this in for you),
-	"health": 80 <-- maximum health of your pacratch,
+	"name": "Fdrosch", <-- Name of Card,
+	"description": "A sinister being, usually found in the depths of the Guacacaca-forests where unfortunate travelers experience it's strong stench.", <-- The description under it,
+	"img": "./res/pacratcher/fdrosch.png", <-- you can leave this empty,
+	"width": 251.75, <-- ingame width of your pacratch (i can fill this in for you),
+	"height": 169.5, <-- ingame height of your pacratch (i can fill this in for you),
+	"health": 80, <-- maximum health of your pacratch
 	"attacks": {
 		"Fdroschkick": { <-- Name of your attack
 			"description": "Kick the opponent with some sexy swole hind-legs",
@@ -43,7 +43,16 @@ Template config file:
 		} <-- You can add as many attacks as you like. But so far, only 2 fit on one card :(
 	},
 	"accuracy": 0.9, <-- your pacratch is like a: 0.0=blind fish, 1.0=hawk
-	"speed": 10 <-- your pacratch is like a: 0.0=slow like a snail, 1.0=fast like a cheeta
+	"speed": 10, <-- your pacratch is like a: 0.0=slow like a snail, 1.0=fast like a cheeta
+	"card": {
+		"borderColor": "#D4AF37", <-- Color of the border of the card
+		"background": "#232323", <-- Backgroundcolor of the card
+		"icons": {
+			"speed": "./res/icons/Schuh.png", <-- Icon for Speed-stats
+			"dmg": "./res/icons/Schwert.png", <-- Icon for Damage-stats
+			"accuracy": "./res/icons/Ziel.png"<-- Icon for Accuracy-stats
+		}
+	}
 }
 ```
 

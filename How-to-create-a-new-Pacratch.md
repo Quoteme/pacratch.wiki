@@ -7,6 +7,8 @@ You can send me whatever idea for a card you would like to see in game, but if i
 
 # Making a complete card
 
+This is optional, if you want to create a complete card. If you are more interested in drawing, look above :)
+
 ### Warnings
 
 Due to heavy development one can only create monster cards so far (no status effect cards/trap cards/...)

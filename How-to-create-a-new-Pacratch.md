@@ -15,14 +15,14 @@ Due to heavy development one can only create monster cards so far (no status eff
 I will also add more options for color and background images and so on!
 
 1. Draw your monster and save it as a PNG file ([example](https://raw.githubusercontent.com/Quoteme/pacratch/master/res/pacratcher/fdrosch.png))
-2. Fill in the template config file below and send it to me. To set one property to it's default value, just remove the line from your config.
+2. Fill in the template config file below and send it to me. To set one property to it's default value, just remove the line from your config. There is a [online preview generator for your card](https://quoteme.github.io/pacratch/cardcreator.html).
 
 Template config file:
 ```
 {
 	"name": "Fdrosch", <-- Name of Card,
 	"description": "A sinister being, usually found in the depths of the Guacacaca-forests where unfortunate travelers experience it's strong stench.", <-- The description under it,
-	"img": "./res/pacratcher/fdrosch.png", <-- you can leave this empty,
+	"img": "./res/pacratcher/fdrosch.png", <-- URL to where yor image is stored. If you upload it somewhere else, paste the url here,
 	"width": 251.75, <-- ingame width of your pacratch (i can fill this in for you),
 	"height": 169.5, <-- ingame height of your pacratch (i can fill this in for you),
 	"health": 80, <-- maximum health of your pacratch

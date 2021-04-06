@@ -58,9 +58,9 @@ Template config file:
 }
 ```
 
-this config file would generate the following pacratch-card:
+this config file would generate the following pacratch-card (remember to delete everything in a line after a "<--":
 
-![example Fdrosch card](https://i.imgur.com/Cv8YOra.png)
+![example Fdrosch card](https://i.imgur.com/j3ULpkc.png)
 
 # Contacting me
 

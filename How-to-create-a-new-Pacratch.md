@@ -26,22 +26,24 @@ Template config file:
 	"width": 251.75, <-- ingame width of your pacratch (i can fill this in for you),
 	"height": 169.5, <-- ingame height of your pacratch (i can fill this in for you),
 	"health": 80, <-- maximum health of your pacratch
-	"attacks": {
-		"Fdroschkick": { <-- Name of your attack
+	"summoningCost" : 5, <-- number of energy required to summon the card / place it from your hand into the arena
+	"turnCost" : 1, <-- number of energy required to keep the card alive each turn. If the energy is not supplied, health will be lost each round
+	"attacks": [
+		{ 
+			"name": "Fdroschkick", <-- Name of your attack
 			"description": "Kick the opponent with some sexy swole hind-legs",
-			"cost": 3, <-- How many energy-points this attack will use
+			"nrg": 3, <-- How many energy-points this attack will use
 			"dmg": 30, <-- damage inflicted on your opponent
-			"speed": 0.6, <-- 0.0=very very slow attack, 1.0=very very fast attack
 			"accuracy": 0.6 <-- 0.0=attack hits 0% of the time, 1.0=attack hits 100% of the time
 		},
-		"Schlecken": {
+		{
+			"name": "Schlecken",
 			"description": "Catch the opponent with your long tongue",
-			"cost": 2,
+			"nrg": 2,
 			"dmg": 10,
-			"speed": 1.0,
 			"accuracy": 1.0
 		} <-- You can add as many attacks as you like. But so far, only 2 fit on one card :(
-	},
+	],
 	"accuracy": 0.9, <-- your pacratch is like a: 0.0=blind fish, 1.0=hawk
 	"speed": 10, <-- your pacratch is like a: 0.0=slow like a snail, 1.0=fast like a cheeta
 	"card": {

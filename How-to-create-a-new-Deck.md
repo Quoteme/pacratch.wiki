@@ -11,7 +11,7 @@ template_deck.json
 {
 	"name": "template deck",
 	"description": "A deck that only serves as an inspiration for future decks",
-	"cards": [
+	"pacratcher": [
 		"./res/pacratcher/oni_warrior.json",
 		"./res/pacratcher/oni_warrior.json",
 		"./res/pacratcher/oni_warrior.json",
